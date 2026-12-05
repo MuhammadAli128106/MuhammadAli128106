@@ -94,11 +94,8 @@
 
 ### ♟️ Fun facts
 
-- I love CATSSS — I will drop everything for a cat photo binge. 🐱
-- My World Cup model picked Spain in June, and Spain lifted the trophy in July — beginner's luck or destiny? I'll take it. ⚽🏆
-- I watched Haikyuu!! and fell head-over-heels for volleyball — now a lifelong fan and occasional player. 🏐
-- Ask me about Islamic history and I won't stop yapping — bring snacks and a comfy chair. 📚☕
-- I'll take a game of chess over small talk any day. Challenge accepted. ♟️
+- I love CATs
+- My World Cup model picked Spain in June, and Spain lifted the trophy in July  :)
 - Volunteered with the **Edhi Foundation** (STEM activities with orphans) and the **Pakistan Red Crescent** (first aid and blood donation).
 
 <p align="center">
